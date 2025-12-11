@@ -1,0 +1,721 @@
+   @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+   /* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+  }
+  
+  :root {
+    --csu-green: #006400;
+    --csu-light-green: #2e8b57;
+    --csu-bg: #f0f8f5;
+    --white: #fff;
+  }
+  
+  /* ========== BODY ========== */
+  body {
+    background-color: var(--csu-bg);
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* ========== HEADER ========== */
+  header {
+    background: rgba(5, 65, 30, 0.959);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80px;
+    padding: 10px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+    z-index: 5;
+  }
+
+  .header-center {
+    display: flex;
+    align-items: center;
+  }
+  
+  .header-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+  
+  .header-text h1 {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  
+  .header-right {
+    text-align: right;
+  }
+  
+  .logout-btn {
+    background-color: #d9534f;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    transition: background 0.3s ease;
+  }
+  .logout-btn:hover {
+    background-color: #c9302c;
+  }
+  
+  /* ========== MAIN CONTAINER ========== */
+  .main-container {
+    display: flex;
+    flex: 1;
+    margin-top: 0;
+  }
+  
+  /* ========== SIDEBAR ========== */
+  .sidebar {
+    width: 240px;
+    background: rgba(5, 65, 30, 0.959);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    color: var(--white);
+    padding: 20px 12px;
+    min-height: calc(100vh - 120px);
+    position: sticky;
+    top: 0;
+  }
+
+  .user-greeting {
+  text-align: center;
+  padding: 10px 5px 15px;
+  margin: 0 0 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.user-greeting p {
+  color: #fff;
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  font-weight: bold;
+}
+
+.user-greeting strong {
+  color: #fff;
+  font-weight: 600;
+  display: inline-block;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  margin-top: 6px;
+  font-size: 1.3rem;
+  letter-spacing: 0.3px;
+}
+  
+  .sidebar ul {
+    list-style: none;
+  }
+  
+  .sidebar ul li {
+    margin: 10px 0;
+  }
+  
+  .sidebar a {
+    color: var(--white);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: 500;
+  }
+
+  .sidebar a i {
+    min-width: 20px;
+    text-align: center;
+  }
+  
+  .sidebar a:hover,
+  .sidebar a.active {
+    background-color: var(--csu-light-green);
+    transform: translateX(5px);
+  }
+  
+/* ===== Improved Dropdown Styling ===== */
+.sidebar ul li.dropdown {
+  position: relative;
+}
+
+.sidebar ul li .dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 5px;
+  background-color: #1e1e1e;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: all 0.2s ease;
+}
+
+.sidebar ul li .dropdown-content a {
+  display: block;
+  margin: 1px 5px;           /* smaller top-bottom gap */
+  padding: 10px 10px;         /* adds space inside the dropdown box */
+  border-radius: 6px;        /* smooth corners for each link */
+  width: calc(100% - 21px);  /* keeps them inside the box */
+}
+
+.sidebar ul li .dropdown-content a:hover {
+  background-color: #597d69ff;
+}
+
+/* Make active link more visible */
+.sidebar ul li .dropdown-content a.active {
+  background-color: #08622fff;
+  font-weight: 600;
+  margin: 0 5px;
+  border-radius: 6px;
+}
+
+  
+  /* ========== CONTENT ========== */
+  .content {
+    flex: 1;
+    padding: 40px;
+    background: var(--csu-bg);
+  }
+  
+  .content h2 {
+  color: #004d25;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.content h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #006400, #2e8b57);
+  border-radius: 2px;
+}
+  
+  /* ========== BUTTONS ========== */
+  .add-request-btn {
+    background: #308458;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    transition: background 0.2s ease;
+  }
+  .add-request-btn:hover {
+    background: #106638;
+  }
+  
+  /* ========== MODALS ========== */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    overflow-y: auto;
+  }
+  
+  .modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 550px;
+    max-height: 90vh;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow-y: auto;
+    animation: fadeIn 0.25s ease;
+  }
+  
+  .close-btn {
+    background: #999;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    float: right;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  .close-btn:hover {
+    background: #777;
+  }
+  
+  /* ========== FORM GRID ========== */
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 20px;
+    margin-top: 10px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    font-weight: 600;
+    margin-bottom: 2px;
+    font-size: 14px;
+  }
+  
+  .form-group input,
+  .form-group select {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  .form-actions {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+   .no-requests-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #4dc79a; /* light blue background */
+  border-left: 5px solid #015320; /* bold left border */
+  color: #053e29;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  margin: 20px 0;
+}
+
+.no-requests-info i {
+  font-size: 20px;
+}
+  
+  /* ========== REQUEST BOXES ========== */
+  .request-box {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #4CAF50;
+    transition: all 0.2s ease;
+    position: relative;
+  }
+
+  .request-box.paid {
+    border-left-color: #4CAF50;
+    background-color: #f8f9fa;
+  }
+
+  .request-box p {
+    margin: 8px 0;
+    color: #455A64;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    line-height: 1.5;
+  }
+
+  .request-box p i {
+    color: #4CAF50;
+    width: 20px;
+    text-align: center;
+  }
+
+  .request-box strong {
+    color: #37474F;
+    min-width: 120px;
+    display: inline-block;
+  }
+
+  /* Note section */
+  .note-section {
+    background-color: #FFF9C4;
+    padding: 12px 15px !important;
+    border-radius: 6px !important;
+    margin: 12px 0 !important;
+    border-left: 3px solid #FFD600 !important;
+    display: flex !important;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .note-section i {
+    color: #F57F17;
+    margin-top: 2px;
+  }
+
+  /* Style for released note */
+  .note-section.released {
+    background-color: #E8F5E9 !important;
+    border-left-color: #4CAF50 !important;
+  }
+
+  .note-section.released i {
+    color: #2E7D32;
+  }
+
+  /* Request actions */
+  .request-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+  }
+
+  .request-actions button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+  }
+
+  .request-actions button i {
+    font-size: 0.9em;
+  }
+
+  .view-btn {
+    background: #4CAF50;
+    color: white;
+  }
+
+  .view-btn:hover {
+    background: #3d8b40;
+    transform: translateY(-1px);
+  }
+
+  .edit-btn {
+    background: #0b7dda;
+    color: #fbf5f5;
+  }
+
+  .edit-btn:hover {
+    background: #0b7dda;
+    transform: translateY(-1px);
+  }
+
+  .delete-btn {
+    background: #F44336;
+    color: white;
+  }
+
+  .delete-btn:hover {
+    background: #D32F2F;
+    transform: translateY(-1px);
+  }
+
+  button.disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+  }
+  
+  /* ========== VIEW MODAL ========== */
+  .view-modal {
+    width: 700px;
+    max-width: 95%;
+    animation: fadeIn 0.25s ease;
+    padding: 25px;
+  }
+
+  /* Two-column grid layout for details */
+  .details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .details-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+  }
+
+  .detail-item:hover {
+    background: #f0f0f0;
+  }
+
+  .detail-item i {
+    color: #4CAF50;
+    font-size: 1.1em;
+    margin-top: 3px;
+  }
+
+  .detail-content {
+    flex: 1;
+  }
+
+  .detail-content strong {
+    display: block;
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 2px;
+  }
+
+  .detail-content span {
+    display: block;
+    font-size: 0.95em;
+    color: #333;
+    word-break: break-word;
+  }
+
+  .detail-item i {
+    color: #4CAF50;
+    font-size: 1.1em;
+    margin-top: 2px;
+    width: 20px;
+    text-align: center;
+  }
+
+  .detail-text {
+    flex: 1;
+  }
+
+  .detail-label {
+    display: block;
+    font-size: 0.85em;
+    color: #666;
+    margin-bottom: 2px;
+  }
+
+  .detail-value {
+    display: block;
+    font-weight: 500;
+    color: #333;
+  }
+
+  /* Note section in modal */
+  .modal .note-section {
+    background: #FFF9C4;
+    padding: 15px !important;
+    border-radius: 8px;
+    margin: 20px 0 0 !important;
+    border-left: 4px solid #FFD600;
+    display: flex !important;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .modal .note-section i {
+    color: #F57F17;
+    margin-top: 2px;
+    font-size: 1.2em;
+  }
+
+  .modal .note-section.released {
+    background: #E8F5E9 !important;
+    border-left-color: #4CAF50 !important;
+  }
+
+  .modal .note-section.released i {
+    color: #2E7D32;
+  }
+
+  .note-content {
+    flex: 1;
+  }
+
+  .note-content p {
+    margin: 0 0 8px 0;
+  }
+
+  .note-content p:last-child {
+    margin-bottom: 0;
+  }
+
+  .details-container p {
+    margin: 6px 0;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  
+  .view-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  /* ========== SAVE BUTTONS ========== */
+  .save-btn {
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    font-size: 14px;
+  }
+  .save-btn:hover {
+    background: #43a047;
+  }
+  
+  /* ========== ANIMATIONS ========== */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 600px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+    .modal-content {
+      width: 90%;
+    }
+  }
+
+  /* Notification popup (bottom-right corner) */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4CAF50; /* green for success */
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  z-index: 9999;
+  font-size: 15px;
+}
+
+/* When showing */
+.notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Optional: red variant for error messages */
+.notification.success { background-color: #4CAF50; }
+.notification.error {
+  background-color: #f44336;
+}
+  
+  /* ========== FOOTER ========== */
+  footer {
+    background: rgba(5, 65, 30, 0.959);
+    color: var(--white);
+    text-align: center;
+    padding: 10px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    font-size: 14px;
+    margin-top: auto;
+  }
+  
+.request-box.rejected {
+  background-color: #ffcccc;
+  border: 1px solid #e74c3c;
+  box-shadow: 0 0 10px rgba(231, 76, 60, 0.5);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.request-box.rejected strong,
+.request-box.rejected p {
+  color: #700000;
+}
+
+.request-box.rejected .request-actions button {
+  opacity: 0.7;
+}
+
+/* 🔴 Rejected request full box */
+.rejected-request {
+  background-color: #ffcccc;
+  border: 2px solid #ff4d4d;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+/* Disabled buttons style */
+button[disabled] {
+  background-color: #847c7c;  /* greyed out */
+  color: #666;             /* muted text */
+  cursor: not-allowed;     /* shows not-allowed cursor */
+  pointer-events: none;    /* disables hover/click effects */
+  opacity: 0.7;            /* optional: make it look inactive */
+}
+
+/* Remove hover effects for disabled buttons */
+button[disabled]:hover {
+  background-color: #ccc;  /* same as normal disabled bg */
+  color: #666;
+}
+
+.needing-update-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: 0.3s;
+}
+
+.needing-update-btn:hover {
+  background-color: #218838;
+}

@@ -1,0 +1,163 @@
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-image: url(../IMAGES/bg1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(5, 65, 30, 0.959);
+  padding: 10px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+header nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+header nav a:hover {
+  color: #a8ffaf;
+  text-shadow: 0 0 8px #7aff94;
+}
+
+/* Main Section */
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  background: rgba(68, 117, 84, 0.459);
+}
+
+/* Login Form Container */
+.login-container {
+  background: rgba(166, 196, 174, 0.692);
+  padding: 40px 40px;
+  border-radius: 15px;
+  border: 2px solid rgba(5, 90, 48, 0.788);
+  width: 100%;
+  max-width: 380px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  text-shadow: 0 0 10px rgb(22, 146, 80);
+}
+
+/* Form Styles */
+form {
+  display: flex;
+  flex-direction: column;
+  border: 1px green;
+}
+
+form label {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #11533a;
+}
+
+form input[type="text"],
+form input[type="password"] {
+  padding: 10px;
+  border: 1.5px solid rgba(255, 255, 255, 0.342);
+  border-radius: 6px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus {
+  outline: none;
+  border-color: #114b2e;
+  box-shadow: 0 0 8px rgba(24, 121, 73, 0.4);
+}
+
+form input[type="text"]::placeholder,
+form input[type="password"]::placeholder{
+  color: white;
+}
+
+/* Options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+  font-size: 0.9rem;
+}
+
+.options label {
+  margin-top: 1px;
+}
+
+.options a {
+  color: #b9ffb9;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.options a:hover {
+  color: #7aff9c;
+  text-shadow: 0 0 6px #69ff9c;
+}
+
+/* Button */
+button {
+  margin-top: 30px;
+  background: linear-gradient(135deg, #09c35a, #14572d);
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #14572d, #09c35a);
+  box-shadow: 0 0 15px rgba(0,255,100,0.4);
+  transform: scale(1.03);
+}
+
+/* Footer */
+footer {
+  margin-top: auto;
+  background: rgba(5, 65, 30, 0.959);
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #d4ffd4;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.3);
+}

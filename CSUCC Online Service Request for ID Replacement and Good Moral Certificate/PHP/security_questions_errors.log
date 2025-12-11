@@ -1,0 +1,287 @@
+[20-Nov-2025 09:51:50 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:51:50 Europe/Berlin] User answers: Array
+(
+    [0] => csac
+    [1] => casc
+    [2] => casc
+)
+
+[20-Nov-2025 09:51:50 Europe/Berlin] Verification error: Unknown column 'id' in 'field list'
+[20-Nov-2025 09:53:17 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:17 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:17 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:17 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:17 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:17 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:17 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:17 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:17 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:17 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:17 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:18 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:18 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:18 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:18 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:18 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:18 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:18 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:18 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:18 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:18 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:18 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:19 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:19 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:19 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:19 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:19 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:19 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:19 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:19 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:19 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:19 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:19 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:19 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:19 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:19 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:19 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:19 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:19 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:19 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:19 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:19 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:20 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:20 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:20 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:20 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:20 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:20 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:20 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:20 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:20 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:20 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:20 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:20 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:53:20 Europe/Berlin] User answers: Array
+(
+    [0] => fsdf
+    [1] => fsd
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:53:20 Europe/Berlin] PHP Warning:  Undefined array key "id" in C:\Users\Ricamae\OneDrive\Desktop\xampp\htdocs\id-replacement\PHP\verify_security_answers.php on line 52
+[20-Nov-2025 09:53:20 Europe/Berlin] Student ID: 
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 1 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 2 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Answer 3 hash: ...
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:53:20 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:53:20 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:54:45 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:54:45 Europe/Berlin] User answers: Array
+(
+    [0] => fdsf
+    [1] => fdsf
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:54:45 Europe/Berlin] Student ID: 2023-0493
+[20-Nov-2025 09:54:45 Europe/Berlin] Answer 1: Empty
+[20-Nov-2025 09:54:45 Europe/Berlin] Answer 2: Empty
+[20-Nov-2025 09:54:45 Europe/Berlin] Answer 3: Empty
+[20-Nov-2025 09:54:45 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:54:45 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:54:45 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:54:45 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:54:46 Europe/Berlin] Verification request for student ID: 2023-0493
+[20-Nov-2025 09:54:46 Europe/Berlin] User answers: Array
+(
+    [0] => fdsf
+    [1] => fdsf
+    [2] => fsdf
+)
+
+[20-Nov-2025 09:54:46 Europe/Berlin] Student ID: 2023-0493
+[20-Nov-2025 09:54:46 Europe/Berlin] Answer 1: Empty
+[20-Nov-2025 09:54:46 Europe/Berlin] Answer 2: Empty
+[20-Nov-2025 09:54:46 Europe/Berlin] Answer 3: Empty
+[20-Nov-2025 09:54:46 Europe/Berlin] Skipping empty answer for question 1
+[20-Nov-2025 09:54:46 Europe/Berlin] Skipping empty answer for question 2
+[20-Nov-2025 09:54:46 Europe/Berlin] Skipping empty answer for question 3
+[20-Nov-2025 09:54:46 Europe/Berlin] Verification result: FAILED (0/3 correct)
+[20-Nov-2025 09:55:59 Europe/Berlin] Verification request for student ID: 32423fs
+[20-Nov-2025 09:55:59 Europe/Berlin] User answers: Array
+(
+    [0] => dsad
+    [1] => dasd
+    [2] => dasd
+)
+
+[20-Nov-2025 09:55:59 Europe/Berlin] Student ID: 32423fs
+[20-Nov-2025 09:55:59 Europe/Berlin] Answer 1: Set
+[20-Nov-2025 09:55:59 Europe/Berlin] Answer 2: Set
+[20-Nov-2025 09:55:59 Europe/Berlin] Answer 3: Set
+[20-Nov-2025 09:55:59 Europe/Berlin] Password verify failed for answer 1
+[20-Nov-2025 09:55:59 Europe/Berlin] User input: 'dsad'
+[20-Nov-2025 09:55:59 Europe/Berlin] Stored hash: $2y$10$tTY...
+[20-Nov-2025 09:55:59 Europe/Berlin] Answer 1: INCORRECT (hashed)
+[20-Nov-2025 09:55:59 Europe/Berlin] Password verify failed for answer 2
+[20-Nov-2025 09:55:59 Europe/Berlin] User input: 'dasd'
+[20-Nov-2025 09:55:59 Europe/Berlin] Stored hash: $2y$10$Vea...
+[20-Nov-2025 09:55:59 Europe/Berlin] Answer 2: INCORRECT (hashed)
+[20-Nov-2025 09:55:59 Europe/Berlin] Password verify failed for answer 3
+[20-Nov-2025 09:55:59 Europe/Berlin] User input: 'dasd'
+[20-Nov-2025 09:55:59 Europe/Berlin] Stored hash: $2y$10$/Hc...
+[20-Nov-2025 09:55:59 Europe/Berlin] Answer 3: INCORRECT (hashed)
+[20-Nov-2025 09:55:59 Europe/Berlin] Verification result: FAILED (0/3 correct)

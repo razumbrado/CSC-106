@@ -1,0 +1,241 @@
+/* ========== RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+:root {
+  --csu-green: #006400;
+  --csu-light-green: #2e8b57;
+  --csu-bg: #f0f8f5;
+  --white: #fff;
+}
+
+/* BODY */
+body {
+  background-color: var—csu-bg;
+  color: #222;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========== HEADER ========== */
+header {
+  background: linear-gradient(90deg, var(--csu-green), var(--csu-light-green));
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  background: rgba(5, 65, 30, 0.959);
+  padding: 10px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 5;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+}
+
+.header-text {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.header-text h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header-text p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.logout-btn {
+  background-color: #d9534f;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+}
+.logout-btn:hover {
+  background-color: #c9302c;
+}
+
+
+/* ========== MAIN CONTAINER ========== */
+.main-container {
+  display: flex;
+  flex: 1;
+  margin-top: 0;
+}
+
+/* ========== SIDEBAR ========== */
+.sidebar {
+  width: 240px;
+  background: rgba(5, 65, 30, 0.959);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  color: var(--white);
+  padding: 20px 12px;
+  min-height: calc(100vh - 80px);
+  position: sticky;
+  top: 0;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar a {
+  color: var(--white);
+  text-decoration: none;
+  display: block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background-color: var(--csu-light-green);
+  transform: translateX(5px);
+}
+
+/* Dropdown */
+.dropdown-content {
+  display: none;
+  list-style: none;
+  padding-left: 15px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+  background: var(--csu-bg);
+}
+
+.content h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: var(--csu-green);
+  font-weight: 750;
+}
+
+/* ============ STEPS SECTION ============ */
+.steps-wrapper {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.04);
+}
+
+.steps {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-left: 36px;
+}
+
+/* Vertical guide line */
+.steps::before {
+  content: "";
+  position: absolute;
+  left: 28px;
+  top: 18px;
+  bottom: 18px;
+  width: 4px;
+  background: linear-gradient(180deg, #01490b, #19e935);
+  border-radius: 4px;
+}
+
+/* Step Box */
+.step {
+  position: relative;
+  padding: 16px 16px 16px 74px;
+  border: 2px solid #88b48eee;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+/* Arrow pointing to the box */
+.step::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 13px solid transparent;
+  border-bottom: 13px solid transparent;
+  border-right: 18px solid #01490b;
+}
+
+/* Number badge */
+.step .badge {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  border: 3px solid #fff;
+  background: #23642b;
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(43, 140, 255, 0.18);
+}
+
+.step h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.step p {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.45;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: var(--csu-green);
+  color: var(--white);
+  text-align: center;
+  background: rgba(5, 65, 30, 0.959);
+  padding: 10px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  font-size: 14px;
+  margin-top: auto;
+}
